@@ -1,5 +1,7 @@
-import atomicWeight
+import atom
 
-weight = atomicWeight.atomic_weight(10, 11)
-print(weight)
+helium = atom.Atom(2,2,3)
+weight = helium.atomic_weight2()
+print (weight)
+
 
